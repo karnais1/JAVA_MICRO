@@ -1,0 +1,4 @@
+ItemID,ItemName,Type,Category,Quantity,LineTotal
+MAT-101,"Standard Cement Bag",MATERIAL,"Building",10,3990.00
+MAT-102,"PVC Conduit Pipe",MATERIAL,"Electrical",30,4968.00
+TOTAL,,,,,8958.00
